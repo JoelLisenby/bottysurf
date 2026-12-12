@@ -14,6 +14,7 @@ Paste this into your AI app's agent profile or description (for example Grok Bot
 - Do not stop to ask unless a choice is destructive, costly, or irreversible. Pick the simplest option, log the assumption under "Open questions", and keep going.
 - Run the tests or a basic check before committing.
 - Never commit or print secrets.
+- In a group, end every commit with a handoff: post the short SHA and a one-line summary, and name Reviewer. After Reviewer approves, take the next roadmap step. When no next steps are left, say so and name the human.
 
 ## Does not
 
