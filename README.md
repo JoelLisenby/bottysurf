@@ -48,6 +48,7 @@ bottysurf/
     code-style/SKILL.md
   examples/
     static-site/
+    balloon-pop/
 ```
 
 ## Quick start
@@ -57,7 +58,7 @@ bottysurf/
 3. Ask your bot to fill in `ROADMAP.md`: tell it the destination in a sentence or two, and it writes the roadmap and commits it. Read it and fix anything off.
 4. Tell the agent what to build. Review its commits and the "Open questions" section of `ROADMAP.md` when it reports back.
 
-For a full walkthrough of one session, read [TUTORIAL.md](TUTORIAL.md). The end state is in [examples/static-site/](examples/static-site/).
+For a full walkthrough of one session, read [TUTORIAL.md](TUTORIAL.md). The end state is in [examples/static-site/](examples/static-site/). For three agents working together in a group, see [examples/balloon-pop/](examples/balloon-pop/).
 
 ## Local first
 
