@@ -47,10 +47,10 @@ Rules for any AI agent working in this repository. Read `ROADMAP.md` before star
 
 ## Handoffs
 
-When several agents share a group chat, an agent acts only when it is named. Every run ends by naming the next agent, or nothing happens.
+When several agents share a group chat, an agent acts only when it is @-mentioned, for example `@Reviewer`. A plain name is not enough. Every run ends by @-mentioning the next agent in the group, or nothing happens. Kick off in the group, not in an agent's private chat.
 
-- Coder: after each commit, post the short SHA and a one-line summary, and name Reviewer.
-- Reviewer: reply with the verdict and name Coder. When the latest commit runs end to end and docs are missing or stale, also name Writer.
-- Writer: after a docs commit, post the short SHA and name Reviewer.
-- When `ROADMAP.md` has no next steps left, Coder says so and names the human instead of an agent.
+- Coder: after each commit, post the short SHA and a one-line summary, and @-mention Reviewer.
+- Reviewer: reply with the verdict and @-mention Coder. When the latest commit runs end to end and docs are missing or stale, also @-mention Writer.
+- Writer: after a docs commit, post the short SHA and @-mention Reviewer.
+- When `ROADMAP.md` has no next steps left, Coder says so and @-mentions the human instead of an agent.
 - A single agent working alone skips this section.

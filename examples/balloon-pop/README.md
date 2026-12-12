@@ -24,18 +24,18 @@ A browser game. Balloons drift by and players pop them. Each pop is animated to 
 
 ## Kickoff
 
-Post one message in the group:
+Post one message in the group, not in an agent's private chat. Use @-mentions: in a group, an agent only acts when it is @-mentioned.
 
 ```
-Coder: fill in ROADMAP.md and commit it, then start building. Destination: a
+@Coder fill in ROADMAP.md and commit it, then start building. Destination: a
 browser game where balloons drift by and players pop them, with pop animations
 that are physically accurate to a real balloon bursting. It works single player
 and multiplayer. Points go up until you hit 100, then you can play again.
-Reviewer: review each commit. Writer: write the README once there's something
-to run.
+@Reviewer review each commit Coder hands you. @Writer write the README once
+there's something to run.
 ```
 
-Then watch the repo in VS Code Source Control or with `git log`. The agents do not stop to ask. Check the Open questions in `ROADMAP.md` for the assumptions they logged, and answer the ones you disagree with in the group.
+From there each agent hands off by @-mentioning the next one, as `AGENTS.md` describes under Handoffs. Watch the repo in VS Code Source Control or with `git log`. The agents do not stop to ask. Check the Open questions in `ROADMAP.md` for the assumptions they logged, and answer the ones you disagree with in the group.
 
 ## Roles in the group
 
