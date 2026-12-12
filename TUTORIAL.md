@@ -23,9 +23,23 @@ harbor-notes/
   public/
 ```
 
-## 3. Fill in the roadmap destination
+## 3. Set up the agent
 
-Edit `ROADMAP.md`:
+In your AI provider's app (for example Grok Bot, or any provider chat app with agents and skills):
+
+1. Create an agent and paste `agents/coder.md` into its profile or description.
+2. Load `skills/roadmap/SKILL.md`, `skills/git/SKILL.md`, `skills/code-style/SKILL.md`, and `skills/deploy-rsync/SKILL.md` into the app's skills feature.
+3. Point the agent at the `harbor-notes` folder.
+
+## 4. Ask the bot to write the roadmap
+
+```
+Read AGENTS.md. Fill in ROADMAP.md for this project: a one-page static site
+for Harbor Notes, a small local writing group. It should say what the group is,
+when it meets, and how to join. Deploy to staging, then production. Commit it.
+```
+
+The agent fills in `ROADMAP.md` and commits it:
 
 ```markdown
 ## Destination
@@ -39,23 +53,15 @@ A one-page static site for Harbor Notes, a small local writing group: what it is
 - [ ] Deploy to production
 ```
 
-Commit the setup with `git add -A` and `git commit -m "Add bottysurf rules and roadmap"`.
-
-## 4. Set up the agent
-
-In your AI provider's app (for example Grok Bot, or any provider chat app with agents and skills):
-
-1. Create an agent and paste `agents/coder.md` into its profile or description.
-2. Load `skills/roadmap/SKILL.md`, `skills/git/SKILL.md`, `skills/code-style/SKILL.md`, and `skills/deploy-rsync/SKILL.md` into the app's skills feature.
-3. Point the agent at the `harbor-notes` folder.
+Read it and correct anything off. You can also write it by hand if you prefer.
 
 ## 5. Give the first instruction
 
 ```
 Read AGENTS.md and ROADMAP.md. Build the Harbor Notes page as public/index.html:
 hand-written HTML with a little inline CSS, no build tools. Include a short
-intro, the meeting time (Tuesdays 7 PM at the harbor library), and a contact
-email. Commit in small steps and keep the roadmap current.
+intro, the meeting time (Tuesdays 7 PM at the harbor library), and how to
+get in touch. Commit in small steps and keep the roadmap current.
 ```
 
 ## 6. What the agent does
@@ -149,4 +155,3 @@ Read the dry run, run it again without `-n`, then open the production URL and ve
 
 - **Private remote:** if the repo has a private remote, the agent pushes after each commit. Otherwise it stays local-only.
 - **Syncthing backup:** if you use Syncthing, sync `harbor-notes` to a backup server or another destination. It is separate from the workflow and not needed for the agent or deploys.
-

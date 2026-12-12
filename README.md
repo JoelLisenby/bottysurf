@@ -52,9 +52,10 @@ bottysurf/
 
 ## Quick start
 
-1. Copy `AGENTS.md` and `ROADMAP.md` into the root of your project repo. Fill in the roadmap destination and next steps.
+1. Copy `AGENTS.md` and `ROADMAP.md` into the root of your project repo.
 2. Paste the agent profiles you want from `agents/` into your AI app's agent profiles, and add the skills from `skills/` to its skills feature.
-3. Tell the agent what to build. Review its commits and the "Open questions" section of `ROADMAP.md` when it reports back.
+3. Ask your bot to fill in `ROADMAP.md`: tell it the destination in a sentence or two, and it writes the roadmap and commits it. Read it and fix anything off.
+4. Tell the agent what to build. Review its commits and the "Open questions" section of `ROADMAP.md` when it reports back.
 
 For a full walkthrough of one session, read [TUTORIAL.md](TUTORIAL.md). The end state is in [examples/static-site/](examples/static-site/).
 
